@@ -1,0 +1,14 @@
+import React from 'react';
+import './App.css';
+import AuthorizeComp from './components/AuthorizeComp';
+
+function App() {
+  return (
+    <div className="App">
+	
+	<AuthorizeComp/>
+    </div>
+  );
+}
+
+export default App;
